@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Scent — เติมเต็มตัวตนในทุกจังหวะของวัน</title>
+  <meta name="description" content="Body Scent เติมเต็มตัวตนในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ส่วนเฉพาะหน้าแรก (ย้ายไปไว้ใน style.css ได้ภายหลัง) */
+    .hero--full {
+      display: flex;
+      align-items: center;
+      min-height: calc(100vh - 4.5rem);
+      min-height: calc(100svh - 4.5rem);
+      padding-block: var(--space-6);
+      text-align: center;
+    }
+    .hero--full h1 { max-width: 14em; margin-inline: auto; }
+    .hero--full .lead { margin-inline: auto; }
+    .hero--full .hero__actions { justify-content: center; }
+
+    a.mood-card { display: block; color: inherit; }
+    .mood-card h3 span { font-size: var(--fs-sm); color: var(--ink-faint); margin-left: 0.4rem; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html" aria-current="page">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero hero--full">
+      <div class="container">
+        <h1>เติมเต็มตัวตนในทุกจังหวะของวัน</h1>
+        <p class="lead">ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+        <div class="hero__actions">
+          <a class="btn" href="product.html">ดูสินค้าทั้งหมด</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="moods">
+      <div class="container">
+        <div class="section-head text-center">
+          <h2>เลือกกลิ่นตามอารมณ์ของคุณ</h2>
+          <span class="rule-gold" aria-hidden="true"></span>
+        </div>
+
+        <div class="grid grid--4">
+
+          <a class="mood-card" data-mood="fresh" href="product.html?mood=fresh">
+            <h3>Fresh <span>สดชื่น</span></h3>
+            <span class="mood-underline" aria-hidden="true"></span>
+            <p>ปลุกพลังความตื่นตัวในทุกเช้าด้วยสัมผัสที่โปร่ง สะอาด และเบาสบาย ราวกับสูดอากาศบริสุทธิ์หลังฝนตกใหม่ๆ</p>
+          </a>
+
+          <a class="mood-card" data-mood="sweet" href="product.html?mood=sweet">
+            <h3>Sweet <span>หวานละมุน</span></h3>
+            <span class="mood-underline" aria-hidden="true"></span>
+            <p>โอบกอดวันธรรมดาให้พิเศษขึ้นด้วยความหอมหวานแผ่วเบา ที่ให้ความรู้สึกอ่อนโยน น่ารัก และอบอุ่นสบายใจทุกครั้งที่ได้กลิ่น</p>
+          </a>
+
+          <a class="mood-card" data-mood="confident" href="product.html?mood=confident">
+            <h3>Confident <span>มั่นใจ</span></h3>
+            <span class="mood-underline" aria-hidden="true"></span>
+            <p>เสริมบุคลิกให้ดูดี นิ่งสงบ และน่าเชื่อถือ ด้วยกลิ่นหอมสะอาดลุ่มลึกที่พร้อมให้คุณก้าวออกไปพบปะผู้คนอย่างเต็มร้อย</p>
+          </a>
+
+          <a class="mood-card" data-mood="romance" href="product.html?mood=romance">
+            <h3>Romance <span>โรแมนติก</span></h3>
+            <span class="mood-underline" aria-hidden="true"></span>
+            <p>เผยเสน่ห์ที่ชวนหลงใหลและน่าจดจำ ด้วยความหอมหวานที่อบอุ่นและมีมิติลึกซึ้ง สร้างบรรยากาศสุดพิเศษในทุกช่วงเวลาสำคัญ</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="brand">Body Scent</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

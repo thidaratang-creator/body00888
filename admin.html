@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>รายการสั่งซื้อ — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ส่วนเฉพาะหน้า admin (ย้ายไปไว้ใน style.css ได้ภายหลัง) */
+    .page-title { font-size: var(--fs-xl); line-height: 1.2; }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-top: 1px solid var(--line-strong);
+      border-bottom: var(--hairline);
+    }
+    #ordersTable {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      font-size: var(--fs-sm);
+    }
+    #ordersTable th {
+      padding: var(--space-2);
+      text-align: left;
+      font-family: var(--font-heading-th);
+      font-weight: 400;
+      white-space: nowrap;
+      border-bottom: var(--hairline);
+    }
+    #ordersTable td {
+      padding: var(--space-2);
+      vertical-align: top;
+      line-height: 1.6;
+      border-bottom: var(--hairline);
+    }
+    #ordersTable tbody tr:last-child td { border-bottom: 0; }
+    #ordersTable td:first-child { white-space: nowrap; color: var(--ink-soft); }
+    #ordersTable th:nth-child(5),
+    #ordersTable td:nth-child(5) { text-align: right; white-space: nowrap; color: var(--gold-deep); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <div class="section-head">
+          <h1 class="page-title">รายการสั่งซื้อ</h1>
+          <span class="rule-gold" aria-hidden="true"></span>
+          <p class="text-muted mb-0">เรียงจากรายการล่าสุดขึ้นก่อน</p>
+        </div>
+
+        <div class="table-wrap">
+          <table id="ordersTable">
+            <thead>
+              <tr>
+                <th scope="col">วันเวลา</th>
+                <th scope="col">ชื่อลูกค้า</th>
+                <th scope="col">เบอร์โทร/Line</th>
+                <th scope="col">รายการสินค้า</th>
+                <th scope="col">จำนวนเงินรวม</th>
+                <th scope="col">หมายเหตุ</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="brand">Body Scent</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
